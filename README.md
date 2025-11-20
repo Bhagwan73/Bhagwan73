@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Bhagwan</h1>
+<h3 align="center">Backend Developer | Node.js Specialist | Blockchain Enthusiast</h3>
 
-<!--
-**Bhagwan73/Bhagwan73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=bhagwan73&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Coding Profiles  
+<p align="left">
+  <a href="https://www.geeksforgeeks.org/user/bhagwan_73/" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/BHAGWAN_73/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-F89F1B?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+</p>
